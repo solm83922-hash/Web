@@ -1,0 +1,68 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pagar Pedido</title>
+
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+<div class="container">
+
+    <h2>Finalizar Pago</h2>
+
+    <!-- RESUMEN DEL PEDIDO -->
+    <div class="section">
+        <h3>Productos a pagar</h3>
+
+        <div class="products-box" id="productos"></div>
+
+        <h2>Total: $<span id="total-pago">0.00</span></h2>
+    </div>
+
+    <!-- DATOS DE TARJETA -->
+    <div class="section">
+        <h3>Información de la Tarjeta</h3>
+
+        <label>Número de Tarjeta</label>
+        <input id="numTarjeta" type="text" maxlength="16" placeholder="1111 2222 3333 4444">
+
+        <label>Nombre del Titular</label>
+        <input id="nomTarjeta" type="text" placeholder="Como aparece en la tarjeta">
+
+        <label>Fecha de Expiración</label>
+        <input id="expTarjeta" type="month">
+
+        <label>Código CVV</label>
+        <input id="cvvTarjeta" type="text" maxlength="3" placeholder="123">
+    </div>
+
+    <!-- INFO ENVÍO -->
+    <div class="section">
+        <h3>Dirección de Envío</h3>
+
+        <label>Nombre Completo</label>
+        <input id="envNombre" type="text" placeholder="Tu nombre">
+
+        <label>Dirección</label>
+        <input id="envDireccion" type="text" placeholder="Calle, número, colonia">
+
+        <label>Ciudad</label>
+        <input id="envCiudad" type="text" placeholder="Ciudad">
+
+        <label>Código Postal</label>
+        <input id="envCP" type="text" placeholder="00000">
+    </div>
+
+    <button class="btn-comprar" onclick="finalizarCompra()">Finalizar Compra</button>
+    <button class="btn-cancelar" onclick="cancelarPago()">Cancelar Pago</button>
+
+</div>
+
+<script src="js/app.js"></script>
+
+</body>
+</html>
